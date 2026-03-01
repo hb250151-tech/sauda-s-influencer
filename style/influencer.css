@@ -1,0 +1,433 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.poppins-fonts {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.nav-banner-colour {
+  color: rgba(58, 58, 58, 1);
+}
+
+/* shared styles */
+.middle {
+  margin: 0 auto;
+}
+
+.max-width {
+  max-width: 1200px;
+}
+
+.flex {
+  display: flex;
+  padding: 0px;
+
+}
+
+/* tag styles */
+.card-price,
+.card-rating,
+.card-discription {
+  margin: 5px;
+}
+
+body {
+  margin: 0px;
+}
+
+/* header styles */
+header {
+  margin: 90px auto;
+}
+
+/* nav styles */
+.navbar {
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-title {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.nav-list {
+  gap: 35px;
+  padding: 0px;
+
+}
+
+.nav-item {
+  list-style: none;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: rgba(58, 58, 58, 1);
+  font-weight: 600;
+}
+
+.nav-icon {
+  color: rgba(0, 0, 0, 1);
+  font-size: 24px;
+}
+
+.cart-icon {
+  font-size: 35px;
+}
+
+/* banner styles */
+.banner {
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.banner-container {
+  max-width: 580px;
+}
+
+.banner-title {
+  font-size: 52px;
+  font-weight: 700;
+  margin: 0px;
+}
+
+.banner-discription {
+  font-weight: 600;
+}
+
+.banner-button {
+  width: 195px;
+  height: 45px;
+  background-color: rgba(224, 44, 109, 1);
+  color: rgba(255, 255, 255, 1);
+  font-weight: 700;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 40px;
+  margin-top: 16px;
+}
+
+.banner-image {
+  background-image: url(../images/circle.svg);
+  background-repeat: no-repeat;
+  padding: 20px 10px 40px 25px;
+}
+
+.camera {
+  max-width: 440px;
+  max-height: 415px;
+  width: 100%;
+}
+
+/* main styles */
+/* available-on styles */
+hr {
+  color: rgba(192, 204, 218, 0.1);
+  width: 1110px;
+}
+
+.available-container {
+  max-width: 1110px;
+  justify-content: space-evenly;
+  text-align: center;
+  padding: 30px 60px;
+}
+
+/* popular-collection styles */
+.popular-collection {
+  margin-top: 100px;
+  max-width: 1050px;
+}
+
+.collection-title {
+  color: rgba(58, 58, 58, 1);
+  font-size: 28px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.popular-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.container-card {
+  border: none;
+  border-radius: 5px;
+  padding: 20px 15px;
+  box-shadow: 0px 0px 40px 0px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+  color: rgba(24, 25, 31, 1);
+  font-size: 28px;
+  font-weight: 500;
+  margin: 20px 0px 10px;
+}
+
+.card-price {
+  color: rgba(0, 0, 0, 0.87);
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.card-rating {
+  font-size: 14px;
+}
+
+.number {
+  color: rgba(94, 99, 102, 1);
+  font-weight: 700;
+}
+
+.card-discription {
+  max-width: 195px;
+  color: rgba(120, 120, 133, 1);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.popular-button {
+  width: 100%;
+  color: rgb(228, 71, 128);
+  border: none;
+  background-color: rgba(255, 255, 255, 1);
+  font-weight: 700;
+  font-size: 16px;
+  margin-top: 50px;
+  text-align: right;
+}
+
+/* featured-product styles */
+.featured-product {
+  margin-top: 100px;
+  justify-content: center;
+  align-items: center;
+  gap: 95px;
+  font-weight: 700;
+}
+
+.feature-title {
+  font-size: 38px;
+  margin: 0px;
+  color: rgba(10, 8, 38, 1);
+}
+
+.feature-discription {
+  color: rgba(108, 108, 108, 1);
+  max-width: 500px;
+}
+
+.feature-button {
+  width: 155px;
+  height: 45px;
+  background-color: rgba(224, 44, 109, 1);
+  color: rgba(255, 255, 255, 1);
+  font-weight: 700;
+  padding: 10px 25px;
+  border: none;
+}
+
+/* footer styles */
+/* influencer-product styles */
+.influencer-product {
+  background-color: rgba(10, 8, 38, 1.00);
+  color: rgba(217, 219, 225, 1);
+}
+
+.influencer-container {
+  max-width: 260px;
+  width: 100%;
+  margin: 100px auto 0px;
+  text-align: center;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.influencer-title {
+  margin: 0px;
+  font-size: 24px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 1);
+}
+
+.influencer-list {
+  gap: 35px;
+}
+
+.influencer-item {
+  list-style: none;
+}
+
+.fa-brands {
+  background-color: rgba(34, 32, 59, 1.00);
+  padding: 10px;
+  border-radius: 50%;
+}
+
+/* responsive media query */
+@media screen and (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    margin-top: 50px;
+  }
+
+  .nav-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    width: 100%;
+  }
+
+  .nav-item {
+    text-align: center;
+  }
+
+  .bottom {
+    grid-column: span 2;
+  }
+
+  .banner,
+  .featured-product {
+    flex-direction: column-reverse;
+  }
+
+  .banner-container {
+    text-align: center;
+    width: 100%;
+  }
+
+  .banner-title {
+    font-size: 28px;
+  }
+
+  .banner-discription {
+    font-weight: 500;
+    font-size: 14px;
+    margin: 15px 45px 20px;
+  }
+
+  .banner-button {
+    font-weight: 500;
+    margin-top: 0px;
+  }
+
+  .banner-image {
+    background-size: 100%;
+    margin: 50px 20px;
+  }
+
+  .camera {
+    width: 100%;
+  }
+
+  hr {
+    width: 350px;
+  }
+
+  .available-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px 50px;
+  }
+
+  .available-image {
+    margin: 0 auto;
+  }
+
+  .popular-container {
+    grid-template-columns: repeat(1, 1fr);
+    margin: 50px 40px 0px;
+  }
+
+  .popular-button {
+    padding-right: 40px;
+    font-size: 18px;
+  }
+
+  .featured-product {
+    gap: 50px;
+    margin: 50px auto 0px;
+    text-align: center;
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+
+  .feature-image {
+    width: 100%;
+  }
+
+  .feature-title {
+    font-size: 24px;
+    padding-left: 0px;
+    padding-right: 0px;
+  }
+
+  .feature-discription {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .influencer-container {
+    margin-top: 50px;
+  }
+}
+
+@media screen and (min-width: 600px) and (max-width: 1100px) {
+  .navbar {
+    margin: 90px 50px 0px;
+  }
+
+  .banner {
+    flex-direction: column-reverse;
+  }
+
+  .banner-container {
+    text-align: center;
+    width: 100%;
+  }
+
+  .banner-image {
+    margin: 60px 0px 40px;
+  }
+
+  .banner-button {
+    width: 210px;
+    height: 60px;
+  }
+
+  hr {
+    width: 850px;
+  }
+
+  .popular-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+    margin: 90px 150px 0px;
+    justify-items: center;
+  }
+
+  .container-card {
+    width: 300px;
+  }
+
+  .popular-button {
+    padding-right: 150px;
+    font-size: 20px;
+  }
+
+  .featured-product {
+    gap: 30px;
+    margin: 100px 50px 0px;
+  }
+
+  .influencer-container {
+    margin-top: 100px;
+  }
+}
